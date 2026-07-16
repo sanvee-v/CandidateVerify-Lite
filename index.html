@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TrustCheck AI - CandidateVerify Lite</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <div class="hero-panel">
+      <div class="hero-copy">
+        <p class="eyebrow">TrustCheck AI</p>
+        <h1>CandidateVerify Lite</h1>
+        <p class="hero-text">A modern assistant for resume review, GitHub validation, and hiring confidence—delivered in seconds.</p>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+      </div>
+    </div>
+
+    <div class="container">
+      <section class="card form-card">
+        <div class="card-header">
+          <div>
+            <h2>Analyze a candidate</h2>
+            <p class="section-note">Upload a resume and GitHub profile to generate skills, evidence, flags, and interview questions.</p>
+          </div>
+        </div>
+
+        <form id="analyze-form" class="form-grid">
+          <div class="field-group">
+            <label for="resume">Resume PDF</label>
+            <input type="file" id="resume" name="resume" accept="application/pdf" required />
+          </div>
+
+          <div class="field-group">
+            <label for="github-username">GitHub username</label>
+            <input type="text" id="github-username" name="github_username" placeholder="Enter GitHub username" required />
+          </div>
+
+          <div class="field-group">
+            <label for="recruiter-preferences">Recruiter preferences</label>
+            <input type="text" id="recruiter-preferences" name="recruiter_preferences" placeholder="e.g. Machine Learning, Deep Learning" />
+            <p class="section-note">Add skills or keywords you need for this role and see how the candidate matches them.</p>
+          </div>
+
+          <button type="button" id="submit-button">Analyze Candidate</button>
+        </form>
+      </section>
+
+      <div id="loading" class="status-banner hidden">Analyzing candidate...</div>
+
+      <section id="results" class="result-grid hidden">
+        <div class="result-card" id="resume-skills"></div>
+        <div class="result-card" id="github-evidence"></div>
+        <div class="result-card" id="flags"></div>
+        <div class="result-card" id="desired-match"></div>
+        <div class="result-card" id="summary"></div>
+        <div class="result-card" id="interview-questions"></div>
+      </section>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
