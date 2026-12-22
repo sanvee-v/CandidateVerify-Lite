@@ -245,17 +245,21 @@ button:active {
   color: #cbd5e1;
 }
 
+#trust-overview,
 #resume-skills,
 #github-evidence,
 #flags,
+#desired-match,
 #summary,
 #interview-questions {
   position: relative;
 }
 
+#trust-overview::before,
 #resume-skills::before,
 #github-evidence::before,
 #flags::before,
+#desired-match::before,
 #summary::before,
 #interview-questions::before {
   content: attr(data-title);
@@ -266,6 +270,45 @@ button:active {
   font-size: 0.8rem;
   text-transform: uppercase;
   letter-spacing: 0.16em;
+}
+
+.trust-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+}
+
+.trust-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.trust-high {
+  background: rgba(16, 185, 129, 0.18);
+  color: #6ee7b7;
+  border: 1px solid rgba(16, 185, 129, 0.35);
+}
+
+.trust-medium {
+  background: rgba(245, 158, 11, 0.18);
+  color: #fcd34d;
+  border: 1px solid rgba(245, 158, 11, 0.35);
+}
+
+.trust-low {
+  background: rgba(239, 68, 68, 0.18);
+  color: #fca5a5;
+  border: 1px solid rgba(239, 68, 68, 0.35);
+}
+
+.repo-stats {
+  color: #cbd5e1;
+  font-size: 0.95rem;
 }
 
 .skill-chip {

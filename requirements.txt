@@ -4,5 +4,4 @@ pdfplumber
 requests
 python-multipart
 python-dotenv
-openai
-google-generativeai
+google-genai
